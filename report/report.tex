@@ -1,0 +1,34 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,array,xcolor,enumitem,float}
+\usepackage[colorlinks,linkcolor=black,citecolor=black,urlcolor=blue!60!black]{hyperref}
+\usepackage{xepersian}
+\settextfont[Path=fonts/,BoldFont=Vazirmatn-Bold.ttf,Scale=0.92]{Vazirmatn-Regular.ttf}
+\linespread{1.35}
+\setlength{\parskip}{3pt}
+\relpenalty=10000 \binoppenalty=10000 \emergencystretch=4em
+\graphicspath{{../figures/}}
+\newcommand{\repourl}{https://github.com/AminSoleimani785/OR-Project1}
+\newcommand{\T}{^{\top}}
+\newcommand{\vecop}{\operatorname{vec}}
+\newcommand{\qpart}[1]{\par\medskip\noindent\textbf{(#1)}\ }
+\newcommand{\qed}{\hfill$\blacksquare$}
+\newenvironment{ltab}{\begin{center}\begin{latin}\centering\small}{\end{latin}\end{center}}
+
+\begin{document}
+\begin{center}
+{\large دانشگاه تهران -- دانشکدگان فنی}\\[2pt]
+{\large درس تحقیق در عملیات}\\[8pt]
+{\LARGE\textbf{پروژه اول: مسئله حمل‌ونقل بهینه}}\\[4pt]
+{\large برنامه‌ریزی خطی و کارایی محاسباتی}\\[8pt]
+محمد امین سلیمانی \quad شماره دانشجویی: ۸۱۰۱۰۲۴۶۴
+\end{center}
+\begin{center}
+\textbf{لینک مخزن گیت‌هاب:}\\[2pt]
+\lr{\url{\repourl}}
+\end{center}
+\noindent کدها، نوت‌بوک، شکل‌ها، جدول‌ها و همه نتایج در مخزن گیت‌هاب پروژه قرار دارند.\footnote{لینک مخزن: \lr{\url{\repourl}}}
+\hrule
+\input{partA_D}
+\input{partE}
+\end{document}

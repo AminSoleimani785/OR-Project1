@@ -1,0 +1,13 @@
+item,value
+python,3.14.0
+os,Windows-11-10.0.22621-SP0
+cpu,"Intel64 Family 6 Model 165 Stepping 2, GenuineIntel"
+numpy,2.5.5
+scipy,1.18.1
+cvxpy,1.10.0
+solver,HiGHS 1.16.0
+primal_feasibility_tolerance,1e-07
+dual_feasibility_tolerance,1e-07
+own_tolerance,1e-09
+seeds,464 465 466 467 468
+time_limit_s,60.0
